@@ -1,0 +1,8 @@
+numpy
+polars
+scikit-learn
+joblib
+matplotlib
+seaborn
+PyMuPDF
+torch
